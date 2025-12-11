@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <style>
+        body{
+            background-color: orange;
+        }
+        button{
+            background-color: rgb(13, 24, 241);
+            border: 1px solid black;
+            color: aliceblue;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 100px; 
+            height: 40px;
+            font-size: 1fr;
+        }
+        button:hover{
+            background-color: rgb(30, 166, 211);
+        }
+        .image{
+            height: 150px;
+            width: 150px;
+            border: 2.5px solid black;
+            border-radius: 50%;
+        }
+        .profile{
+            background-color: white;
+            border: 2px solid navajowhite;
+            width: 320px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 0 auto;
+            margin-top: 5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition:normal 1s ease 0s all;
+        }
+
+        .profile:hover{
+            transform: scale(1.01);
+        }
+        .skill{
+            /* background-color: #557; */
+            list-style: none;
+        }
+        .about{
+            color: #557;
+            font-size: 18px;
+            line-height: 1.5;
+        }
+        .skill li{
+            display: inline-block;
+            background-color: #e5e7eb;
+            padding: 5px 10px;
+            margin: 3px;
+            border-radius: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile">
+       
+        <img class="image"  src="toxic.jpg" alt="">
+         <h2>STUDENT</h2>
+        <h3> 3<sup>rd </sup> sem cse student</h3>
+        <p class="about">cse udergraduate at smvit 2 <sup>nd</sup><br>in bangalore <br>Iam intersted in Game Development</p>
+        <h3>Skills</h3>
+        <ul class="skill">
+            <li>HTML||CSS</li>
+            <li>Basics in python,c,java</li>
+            <li>DSA in c</li>
+        </ul>
+        <button>Contact Me</button>
+    </div>
+    
+</body>
+</html>
